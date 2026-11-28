@@ -1,0 +1,6 @@
+{
+  "name": "زندگییار AI",
+  "description": "دستیار هوشمند مدیریت زندگی، زمان، اهداف، عادت‌ها و امور مالی کاملاً آفلاین و محلی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
